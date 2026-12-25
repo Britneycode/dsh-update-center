@@ -2,8 +2,8 @@
  "name": "dsh-plugin-topic",
  "url": "https://github.com/search?q=topic%3Adsh-plugin",
  "source": "GitHub topic:dsh-plugin",
- "updated": "2026-12-24",
- "count": 1198,
+ "updated": "2026-12-25",
+ "count": 1216,
  "categories": {
   "ui": {
    "en": "UI Enhancements",
@@ -78,7 +78,7 @@
     "zh": ""
    },
    "npm": "dsh-ab-wechat-scrape",
-   "stars": 299614,
+   "stars": 300099,
    "install": "dsh plugin --profile web add dsh-ab-wechat-scrape",
    "added": "2026-08-13"
   },
@@ -93,7 +93,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 113354,
+   "stars": 113483,
    "install": "dsh plugin --profile web add github:nexu-io/open-design",
    "added": "2026-08-16"
   },
@@ -123,7 +123,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 44049,
+   "stars": 44087,
    "install": "dsh plugin --profile web add github:volcengine/OpenViking",
    "added": "2026-08-16"
   },
@@ -168,7 +168,7 @@
     "zh": ""
    },
    "npm": "@tt-a1i/archify-dsh",
-   "stars": 113804,
+   "stars": 113995,
    "install": "dsh plugin --profile web add @tt-a1i/archify-dsh",
    "added": "2026-08-14"
   },
@@ -183,7 +183,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 36859,
+   "stars": 36887,
    "install": "dsh plugin --profile web add github:freestylefly/awesome-gpt-image-2",
    "added": "2026-07-22"
   },
@@ -198,7 +198,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 8409,
+   "stars": 8412,
    "install": "dsh plugin --profile web add github:YaoApp/yao",
    "added": "2026-08-15"
   },
@@ -228,7 +228,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 6453,
+   "stars": 6457,
    "install": "dsh plugin --profile web add github:Q00/ouroboros",
    "added": "2026-08-16"
   },
@@ -273,7 +273,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 4447,
+   "stars": 4449,
    "install": "dsh plugin --profile web add github:crafter-station/petdex",
    "added": "2026-08-14"
   },
@@ -288,7 +288,7 @@
     "zh": ""
    },
    "npm": "dsh-plugin-catalog",
-   "stars": 27059,
+   "stars": 27102,
    "install": "dsh plugin --profile web add dsh-plugin-catalog",
    "added": "2026-08-16"
   },
@@ -348,7 +348,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3889,
+   "stars": 3891,
    "install": "dsh plugin --profile web add github:foryourhealth111-pixel/Vibe-Skills",
    "added": "2026-08-11"
   },
@@ -378,7 +378,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3960,
+   "stars": 3961,
    "install": "dsh plugin --profile web add github:whiteguo233/OpenBiliClaw",
    "added": "2026-08-16"
   },
@@ -408,7 +408,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 5223,
+   "stars": 5227,
    "install": "dsh plugin --profile web add github:liustack/modlens",
    "added": "2026-08-16"
   },
@@ -438,7 +438,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 5566,
+   "stars": 5572,
    "install": "dsh plugin --profile web add github:omdsh-dev/DSH-better-sidebar",
    "added": "2026-08-16"
   },
@@ -453,7 +453,7 @@
     "zh": ""
    },
    "npm": "@deepseek-harness-tui/dsh-tui",
-   "stars": 9417,
+   "stars": 9468,
    "install": "dsh plugin --profile web add @deepseek-harness-tui/dsh-tui",
    "added": "2026-08-16"
   },
@@ -543,7 +543,7 @@
     "zh": ""
    },
    "npm": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
-   "stars": 3221,
+   "stars": 3223,
    "install": "dsh plugin --profile web add @smalltailqwq/dsh-client-ui-skin-maid-atelier",
    "added": "2026-08-16"
   },
@@ -753,7 +753,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 802,
+   "stars": 805,
    "install": "dsh plugin --profile web add github:mnemon-dev/mnemon",
    "added": "2026-08-16"
   },
@@ -783,7 +783,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 11272,
+   "stars": 11291,
    "install": "dsh plugin --profile web add github:superdesigndev/treg",
    "added": "2026-08-16"
   },
@@ -798,7 +798,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1193,
+   "stars": 1195,
    "install": "dsh plugin --profile web add github:superdesigndev/superdesign-skill",
    "added": "2026-08-15"
   },
@@ -813,7 +813,7 @@
     "zh": ""
    },
    "npm": "dshmarket",
-   "stars": 15385,
+   "stars": 15452,
    "install": "dsh plugin --profile web add dshmarket",
    "added": "2026-08-16"
   },
@@ -843,7 +843,7 @@
     "zh": ""
    },
    "npm": "@nanmicoder/dsh-agent-teams",
-   "stars": 3456,
+   "stars": 3472,
    "install": "dsh plugin --profile web add @nanmicoder/dsh-agent-teams",
    "added": "2026-08-15"
   },
@@ -858,7 +858,7 @@
     "zh": ""
    },
    "npm": "@yogsoth-ai/dare-dsh",
-   "stars": 576,
+   "stars": 579,
    "install": "dsh plugin --profile web add @yogsoth-ai/dare-dsh",
    "added": "2026-08-15"
   },
@@ -888,7 +888,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 509382,
+   "stars": 510324,
    "install": "dsh plugin --profile web add github:morluto/rea",
    "added": "2026-08-14"
   },
@@ -918,7 +918,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 405,
+   "stars": 406,
    "install": "dsh plugin --profile web add github:Minara-AI/minara-skills",
    "added": "2026-08-04"
   },
@@ -933,7 +933,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1074,
+   "stars": 1076,
    "install": "dsh plugin --profile web add github:Electricitysheep/dsh-handbook",
    "added": "2026-08-15"
   },
@@ -993,7 +993,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1332,
+   "stars": 1333,
    "install": "dsh plugin --profile web add github:ysr666/dsh-vision-router",
    "added": "2026-08-16"
   },
@@ -1068,7 +1068,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1663,
+   "stars": 1672,
    "install": "dsh plugin --profile web add github:zhoushoujianwork/easyeda-agent",
    "added": "2026-08-14"
   },
@@ -1128,7 +1128,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 426,
+   "stars": 427,
    "install": "dsh plugin --profile web add github:vlln/whale-girl",
    "added": "2026-08-15"
   },
@@ -1293,7 +1293,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1188,
+   "stars": 1192,
    "install": "dsh plugin --profile web add github:omdsh-dev/dsh-genui",
    "added": "2026-08-15"
   },
@@ -1368,7 +1368,7 @@
     "zh": ""
    },
    "npm": "@liustack/modsearch",
-   "stars": 1121,
+   "stars": 1122,
    "install": "dsh plugin --profile web add @liustack/modsearch",
    "added": "2026-08-15"
   },
@@ -1398,7 +1398,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1035,
+   "stars": 1038,
    "install": "dsh plugin --profile web add github:csyangwen/dsh-memory-evolve",
    "added": "2026-08-14"
   },
@@ -1473,7 +1473,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 426,
+   "stars": 428,
    "install": "dsh plugin --profile web add github:hikariming/dshfind",
    "added": "2026-08-15"
   },
@@ -1533,7 +1533,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 146,
+   "stars": 147,
    "install": "dsh plugin --profile web add github:Leslie-SSS/seeWxapkg",
    "added": "2026-08-16"
   },
@@ -1893,7 +1893,7 @@
     "zh": ""
    },
    "npm": "dsh-desktop-base",
-   "stars": 1005,
+   "stars": 1006,
    "install": "dsh plugin --profile web add dsh-desktop-base",
    "added": "2026-08-16"
   },
@@ -1938,7 +1938,7 @@
     "zh": ""
    },
    "npm": "dsh-pet",
-   "stars": 7398,
+   "stars": 7419,
    "install": "dsh plugin --profile web add dsh-pet",
    "added": "2026-08-15"
   },
@@ -2148,7 +2148,7 @@
     "zh": ""
    },
    "npm": "@tencent-connect/dsh-qqbot",
-   "stars": 694,
+   "stars": 697,
    "install": "dsh plugin --profile web add @tencent-connect/dsh-qqbot",
    "added": "2026-08-16"
   },
@@ -2208,7 +2208,7 @@
     "zh": ""
    },
    "npm": "dsh-mnemon",
-   "stars": 1323,
+   "stars": 1333,
    "install": "dsh plugin --profile web add dsh-mnemon",
    "added": "2026-08-16"
   },
@@ -2223,7 +2223,7 @@
     "zh": ""
    },
    "npm": "dsh-chat-import",
-   "stars": 351,
+   "stars": 352,
    "install": "dsh plugin --profile web add dsh-chat-import",
    "added": "2026-08-16"
   },
@@ -2268,7 +2268,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1232,
+   "stars": 1235,
    "install": "dsh plugin --profile web add github:kelai141/dsh-mobile-apk",
    "added": "2026-08-16"
   },
@@ -2343,7 +2343,7 @@
     "zh": ""
    },
    "npm": "dsh-cost-meter",
-   "stars": 873,
+   "stars": 875,
    "install": "dsh plugin --profile web add dsh-cost-meter",
    "added": "2026-08-16"
   },
@@ -2358,7 +2358,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2332,
+   "stars": 2348,
    "install": "dsh plugin --profile web add github:Devin-AXIS/deepseek-design",
    "added": "2026-08-16"
   },
@@ -3333,7 +3333,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 652,
+   "stars": 660,
    "install": "dsh plugin --profile web add github:dhicoc/dsh-reverse-skill",
    "added": "2026-08-16"
   },
@@ -3408,7 +3408,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 207,
+   "stars": 208,
    "install": "dsh plugin --profile web add github:morluto/leantoken",
    "added": "2026-08-15"
   },
@@ -3438,7 +3438,7 @@
     "zh": ""
    },
    "npm": "dsh-client-auto-continue",
-   "stars": 229,
+   "stars": 230,
    "install": "dsh plugin --profile web add dsh-client-auto-continue",
    "added": "2026-08-16"
   },
@@ -3693,7 +3693,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 238,
+   "stars": 239,
    "install": "dsh plugin --profile web add github:2BingLing/dsh-market",
    "added": "2026-08-16"
   },
@@ -4008,7 +4008,7 @@
     "zh": ""
    },
    "npm": "dsh-remote",
-   "stars": 482,
+   "stars": 487,
    "install": "dsh plugin --profile web add dsh-remote",
    "added": "2026-08-16"
   },
@@ -4608,7 +4608,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 225,
+   "stars": 226,
    "install": "dsh plugin --profile web add github:runzhliu/deepseek-harness-docker",
    "added": "2026-08-14"
   },
@@ -4968,7 +4968,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 437,
+   "stars": 439,
    "install": "dsh plugin --profile web add github:imsai-sh/awesome-deepseek-harness-plugins",
    "added": "2026-08-16"
   },
@@ -4983,7 +4983,7 @@
     "zh": ""
    },
    "npm": "@xmanrui/dsh-im",
-   "stars": 4193,
+   "stars": 4200,
    "install": "dsh plugin --profile web add @xmanrui/dsh-im",
    "added": "2026-08-16"
   },
@@ -6303,7 +6303,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 172,
+   "stars": 173,
    "install": "dsh plugin --profile web add github:THU-MAIC/dsh-openmaic",
    "added": "2026-08-13"
   },
@@ -7957,7 +7957,7 @@
     "zh": ""
    },
    "npm": "dsh-pocket",
-   "stars": 3410,
+   "stars": 3416,
    "install": "dsh plugin --profile web add dsh-pocket",
    "added": "2026-08-16"
   },
@@ -8077,7 +8077,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1178,
+   "stars": 1180,
    "install": "dsh plugin --profile web add github:beiyege-01/dsh-voice-ai-girlfriend",
    "added": "2026-08-16"
   },
@@ -8257,7 +8257,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 440,
+   "stars": 445,
    "install": "dsh plugin --profile web add github:sorsama/deepseek-harness-mobile",
    "added": "2026-08-15"
   },
@@ -8437,7 +8437,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 27506,
+   "stars": 27533,
    "install": "dsh plugin --profile web add github:walkinglabs/learn-harness-engineering",
    "added": "2026-08-06"
   },
@@ -8452,7 +8452,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3733,
+   "stars": 3752,
    "install": "dsh plugin --profile web add github:Alisa0808/vox-director",
    "added": "2026-08-11"
   },
@@ -8467,7 +8467,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 824,
+   "stars": 827,
    "install": "dsh plugin --profile web add github:Awesome-AI-Pedia/Awesome-AI-Pedia",
    "added": "2026-08-17"
   },
@@ -8677,7 +8677,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 14163,
+   "stars": 14176,
    "install": "dsh plugin --profile web add github:EverMind-AI/EverOS",
    "added": "2026-08-17"
   },
@@ -8692,7 +8692,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3613,
+   "stars": 3616,
    "install": "dsh plugin --profile web add github:chuspeeism/dashi-taskboard",
    "added": "2026-08-18"
   },
@@ -8707,7 +8707,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2438,
+   "stars": 2444,
    "install": "dsh plugin --profile web add github:Jesseovo/last30days-skill-cn",
    "added": "2026-07-20"
   },
@@ -8722,7 +8722,7 @@
     "zh": ""
    },
    "npm": "@wxg-prc-cpg/browser-skill-dsh-plugin",
-   "stars": 11215,
+   "stars": 11231,
    "install": "dsh plugin --profile web add @wxg-prc-cpg/browser-skill-dsh-plugin",
    "added": "2026-08-18"
   },
@@ -8767,7 +8767,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2417,
+   "stars": 2422,
    "install": "dsh plugin --profile web add github:MemTensor/memmy-agent",
    "added": "2026-08-18"
   },
@@ -8842,7 +8842,7 @@
     "zh": ""
    },
    "npm": "dsh-skill-mcp-panel",
-   "stars": 307,
+   "stars": 308,
    "install": "dsh plugin --profile web add dsh-skill-mcp-panel",
    "added": "2026-08-18"
   },
@@ -8857,7 +8857,7 @@
     "zh": ""
    },
    "npm": "dsh-memento",
-   "stars": 147,
+   "stars": 148,
    "install": "dsh plugin --profile web add dsh-memento",
    "added": "2026-08-18"
   },
@@ -8902,7 +8902,7 @@
     "zh": ""
    },
    "npm": "dsh-plugin-wallpaper-engine",
-   "stars": 10647,
+   "stars": 10746,
    "install": "dsh plugin --profile web add dsh-plugin-wallpaper-engine",
    "added": "2026-08-17"
   },
@@ -8947,7 +8947,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 628,
+   "stars": 629,
    "install": "dsh plugin --profile web add github:howmp/dsh-pentest",
    "added": "2026-08-16"
   },
@@ -9097,7 +9097,7 @@
     "zh": ""
    },
    "npm": "dsh-free-search",
-   "stars": 2491,
+   "stars": 2547,
    "install": "dsh plugin --profile web add dsh-free-search",
    "added": "2026-08-17"
   },
@@ -9157,7 +9157,7 @@
     "zh": ""
    },
    "npm": "dsh-mobile",
-   "stars": 1156,
+   "stars": 1160,
    "install": "dsh plugin --profile web add dsh-mobile",
    "added": "2026-08-18"
   },
@@ -9217,7 +9217,7 @@
     "zh": ""
    },
    "npm": "dsh-plugin-subscriptions",
-   "stars": 685,
+   "stars": 686,
    "install": "dsh plugin --profile web add dsh-plugin-subscriptions",
    "added": "2026-08-17"
   },
@@ -9307,7 +9307,7 @@
     "zh": ""
    },
    "npm": "dsh-codex-subscription",
-   "stars": 654,
+   "stars": 657,
    "install": "dsh plugin --profile web add dsh-codex-subscription",
    "added": "2026-08-18"
   },
@@ -9367,7 +9367,7 @@
     "zh": ""
    },
    "npm": "dsh-image-gen",
-   "stars": 2220,
+   "stars": 2224,
    "install": "dsh plugin --profile web add dsh-image-gen",
    "added": "2026-08-18"
   },
@@ -9472,7 +9472,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 12697,
+   "stars": 12703,
    "install": "dsh plugin --profile web add github:MemTensor/MemOS",
    "added": "2026-08-18"
   },
@@ -9487,7 +9487,7 @@
     "zh": ""
    },
    "npm": "@cloudbase/dsh-plugin",
-   "stars": 1181,
+   "stars": 1182,
    "install": "dsh plugin --profile web add @cloudbase/dsh-plugin",
    "added": "2026-08-19"
   },
@@ -9622,7 +9622,7 @@
     "zh": ""
    },
    "npm": "dsh-whale-widget",
-   "stars": 7729,
+   "stars": 7746,
    "install": "dsh plugin --profile web add dsh-whale-widget",
    "added": "2026-08-18"
   },
@@ -9952,7 +9952,7 @@
     "zh": ""
    },
    "npm": "dsh-univer-office",
-   "stars": 815,
+   "stars": 818,
    "install": "dsh plugin --profile web add dsh-univer-office",
    "added": "2026-08-19"
   },
@@ -10327,7 +10327,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1393,
+   "stars": 1404,
    "install": "dsh plugin --profile web add github:liangmianya/dsh-synapse",
    "added": "2026-08-20"
   },
@@ -10372,7 +10372,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 210,
+   "stars": 211,
    "install": "dsh plugin --profile web add github:MiaoQichuan/new-litigation-visualization",
    "added": "2026-08-20"
   },
@@ -10552,7 +10552,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2080,
+   "stars": 2088,
    "install": "dsh plugin --profile web add github:flizzywine/dsh-tavern",
    "added": "2026-08-21"
   },
@@ -10597,7 +10597,7 @@
     "zh": ""
    },
    "npm": "dsh-plugin",
-   "stars": 617,
+   "stars": 618,
    "install": "dsh plugin --profile web add dsh-plugin",
    "added": "2026-08-20"
   },
@@ -10612,7 +10612,7 @@
     "zh": ""
    },
    "npm": "@michengai/dsh-skills-manager",
-   "stars": 700,
+   "stars": 703,
    "install": "dsh plugin --profile web add @michengai/dsh-skills-manager",
    "added": "2026-08-20"
   },
@@ -10657,7 +10657,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 25369,
+   "stars": 25383,
    "install": "dsh plugin --profile web add github:nocobase/nocobase",
    "added": "2026-08-22"
   },
@@ -10672,7 +10672,7 @@
     "zh": ""
    },
    "npm": "@wxg-prc-cpg/dsh-weknora",
-   "stars": 39966,
+   "stars": 40020,
    "install": "dsh plugin --profile web add @wxg-prc-cpg/dsh-weknora",
    "added": "2026-08-21"
   },
@@ -10912,7 +10912,7 @@
     "zh": ""
    },
    "npm": "dsh-deja",
-   "stars": 1985,
+   "stars": 1992,
    "install": "dsh plugin --profile web add dsh-deja",
    "added": "2026-08-23"
   },
@@ -11107,7 +11107,7 @@
     "zh": ""
    },
    "npm": "dsh-builtin-browser",
-   "stars": 232,
+   "stars": 234,
    "install": "dsh plugin --profile web add dsh-builtin-browser",
    "added": "2026-08-16"
   },
@@ -11287,7 +11287,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 323,
+   "stars": 325,
    "install": "dsh plugin --profile web add github:MichengAI/dsh-agency-agents",
    "added": "2026-08-23"
   },
@@ -11317,7 +11317,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 27335,
+   "stars": 27396,
    "install": "dsh plugin --profile web add github:titanwings/distilly",
    "added": "2026-08-24"
   },
@@ -11332,7 +11332,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 38174,
+   "stars": 38218,
    "install": "dsh plugin --profile web add github:anywhere-labs/dsh-desktop",
    "added": "2026-08-25"
   },
@@ -11347,7 +11347,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 10895,
+   "stars": 10897,
    "install": "dsh plugin --profile web add github:zhu1090093659/dsh-web",
    "added": "2026-08-25"
   },
@@ -11362,7 +11362,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3956,
+   "stars": 3959,
    "install": "dsh plugin --profile web add github:agentscope-ai/ReMe",
    "added": "2026-08-24"
   },
@@ -11407,7 +11407,7 @@
     "zh": ""
    },
    "npm": "@oh-story/dsh",
-   "stars": 949,
+   "stars": 952,
    "install": "dsh plugin --profile web add @oh-story/dsh",
    "added": "2026-08-24"
   },
@@ -11587,7 +11587,7 @@
     "zh": ""
    },
    "npm": "dsh-config-manager",
-   "stars": 460,
+   "stars": 461,
    "install": "dsh plugin --profile web add dsh-config-manager",
    "added": "2026-08-24"
   },
@@ -11662,7 +11662,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2098,
+   "stars": 2116,
    "install": "dsh plugin --profile web add github:ADWMC/helm-d",
    "added": "2026-08-24"
   },
@@ -11812,7 +11812,7 @@
     "zh": ""
    },
    "npm": "@michengai/dsh-archive-manager",
-   "stars": 466,
+   "stars": 471,
    "install": "dsh plugin --profile web add @michengai/dsh-archive-manager",
    "added": "2026-08-24"
   },
@@ -11887,7 +11887,7 @@
     "zh": ""
    },
    "npm": "dsh-agy-link",
-   "stars": 359,
+   "stars": 361,
    "install": "dsh plugin --profile web add dsh-agy-link",
    "added": "2026-08-27"
   },
@@ -11962,7 +11962,7 @@
     "zh": ""
    },
    "npm": "dsh-mattpocock-skills-deck",
-   "stars": 485,
+   "stars": 486,
    "install": "dsh plugin --profile web add dsh-mattpocock-skills-deck",
    "added": "2026-08-28"
   },
@@ -12097,7 +12097,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1991,
+   "stars": 2000,
    "install": "dsh plugin --profile web add github:Unclecheng-li/AI_Animation",
    "added": "2026-08-30"
   },
@@ -12112,7 +12112,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 909,
+   "stars": 910,
    "install": "dsh plugin --profile web add github:wecode-ai/Wegent",
    "added": "2026-08-31"
   },
@@ -12142,7 +12142,7 @@
     "zh": ""
    },
    "npm": "ds-harness-remote",
-   "stars": 5106,
+   "stars": 5175,
    "install": "dsh plugin --profile web add ds-harness-remote",
    "added": "2026-08-31"
   },
@@ -12172,7 +12172,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 328,
+   "stars": 330,
    "install": "dsh plugin --profile web add github:Justin-sky/ai-art-engine",
    "added": "2026-08-31"
   },
@@ -12277,7 +12277,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 362,
+   "stars": 363,
    "install": "dsh plugin --profile web add github:SiriLee/dsh-rewind",
    "added": "2026-08-31"
   },
@@ -12367,7 +12367,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 212,
+   "stars": 213,
    "install": "dsh plugin --profile web add github:leenkcool/Blue-Whale-Harness",
    "added": "2026-09-01"
   },
@@ -12427,7 +12427,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 10724,
+   "stars": 10753,
    "install": "dsh plugin --profile web add github:anbeime/skill",
    "added": "2026-09-02"
   },
@@ -12487,7 +12487,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 8598,
+   "stars": 8603,
    "install": "dsh plugin --profile web add github:plastic-labs/honcho",
    "added": "2026-09-02"
   },
@@ -12592,7 +12592,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1470,
+   "stars": 1475,
    "install": "dsh plugin --profile web add github:OpenPetsHQ/openpets",
    "added": "2026-09-02"
   },
@@ -12637,7 +12637,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 401,
+   "stars": 402,
    "install": "dsh plugin --profile web add github:zhu1090093659/dsh-trading",
    "added": "2026-09-04"
   },
@@ -12727,7 +12727,7 @@
     "zh": ""
    },
    "npm": "dsh-thoughtdag",
-   "stars": 866,
+   "stars": 868,
    "install": "dsh plugin --profile web add dsh-thoughtdag",
    "added": "2026-09-05"
   },
@@ -12952,7 +12952,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1130,
+   "stars": 1131,
    "install": "dsh plugin --profile web add github:LiPu-jpg/Openwrite",
    "added": "2026-09-09"
   },
@@ -13057,7 +13057,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 632,
+   "stars": 633,
    "install": "dsh plugin --profile web add github:gitroomhq/postiz-agent",
    "added": "2026-09-11"
   },
@@ -13177,7 +13177,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 46863,
+   "stars": 46957,
    "install": "dsh plugin --profile web add github:reactive-resume/reactive-resume",
    "added": "2026-09-12"
   },
@@ -13192,7 +13192,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 910,
+   "stars": 914,
    "install": "dsh plugin --profile web add github:himovo/movo",
    "added": "2026-09-13"
   },
@@ -13222,7 +13222,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3189,
+   "stars": 3193,
    "install": "dsh plugin --profile web add github:sopaco/deepwiki-rs",
    "added": "2026-09-13"
   },
@@ -13462,7 +13462,7 @@
     "zh": ""
    },
    "npm": "dsh-bloom-theme",
-   "stars": 391,
+   "stars": 395,
    "install": "dsh plugin --profile web add dsh-bloom-theme",
    "added": "2026-09-17"
   },
@@ -13522,7 +13522,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 6891,
+   "stars": 6901,
    "install": "dsh plugin --profile web add github:loopx-project/loopx",
    "added": "2026-09-20"
   },
@@ -13597,7 +13597,7 @@
     "zh": ""
    },
    "npm": "@linfengqaqtat/dsh-scriptor",
-   "stars": 8270,
+   "stars": 8276,
    "install": "dsh plugin --profile web add @linfengqaqtat/dsh-scriptor",
    "added": "2026-09-21"
   },
@@ -13642,7 +13642,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 821,
+   "stars": 822,
    "install": "dsh plugin --profile web add github:yyh-001/DSH-X",
    "added": "2026-09-21"
   },
@@ -13747,7 +13747,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1707,
+   "stars": 1716,
    "install": "dsh plugin --profile web add github:Miaotofu01/Study-Mate",
    "added": "2026-09-24"
   },
@@ -13777,7 +13777,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 4266,
+   "stars": 4284,
    "install": "dsh plugin --profile web add github:anywhere-labs/Agents-Anywhere",
    "added": "2026-09-25"
   },
@@ -13822,7 +13822,7 @@
     "zh": ""
    },
    "npm": "dsh-brewreel",
-   "stars": 202,
+   "stars": 203,
    "install": "dsh plugin --profile web add dsh-brewreel",
    "added": "2026-09-27"
   },
@@ -13897,7 +13897,7 @@
     "zh": ""
    },
    "npm": "dsh-opencode-go",
-   "stars": 492,
+   "stars": 496,
    "install": "dsh plugin --profile web add dsh-opencode-go",
    "added": "2026-09-26"
   },
@@ -13927,7 +13927,7 @@
     "zh": ""
    },
    "npm": "dsh-connect-workbuddy",
-   "stars": 2901,
+   "stars": 2933,
    "install": "dsh plugin --profile web add dsh-connect-workbuddy",
    "added": "2026-09-29"
   },
@@ -13972,7 +13972,7 @@
     "zh": ""
    },
    "npm": "dsh-claude-style",
-   "stars": 917,
+   "stars": 923,
    "install": "dsh plugin --profile web add dsh-claude-style",
    "added": "2026-10-01"
   },
@@ -14032,7 +14032,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2283,
+   "stars": 2288,
    "install": "dsh plugin --profile web add github:kenryu42/cc-safety-net",
    "added": "2026-10-02"
   },
@@ -14107,7 +14107,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 381,
+   "stars": 382,
    "install": "dsh plugin --profile web add github:techflag/workdsh",
    "added": "2026-10-04"
   },
@@ -14137,7 +14137,7 @@
     "zh": ""
    },
    "npm": "@ebony-vinyl/dsh-our-free-model",
-   "stars": 101430,
+   "stars": 101700,
    "install": "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model",
    "added": "2026-10-05"
   },
@@ -14152,7 +14152,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2603,
+   "stars": 2610,
    "install": "dsh plugin --profile web add github:sixtysevenlf/dsh-blender-plugin",
    "added": "2026-10-05"
   },
@@ -14227,7 +14227,7 @@
     "zh": ""
    },
    "npm": "dsh-connect-trae",
-   "stars": 376,
+   "stars": 382,
    "install": "dsh plugin --profile web add dsh-connect-trae",
    "added": "2026-10-07"
   },
@@ -14242,7 +14242,7 @@
     "zh": ""
    },
    "npm": "@contexera/dsh-agent-team",
-   "stars": 148,
+   "stars": 150,
    "install": "dsh plugin --profile web add @contexera/dsh-agent-team",
    "added": "2026-10-08"
   },
@@ -14287,7 +14287,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2111,
+   "stars": 2117,
    "install": "dsh plugin --profile web add github:hanliang97/MatrixMedia",
    "added": "2026-10-09"
   },
@@ -14362,7 +14362,7 @@
     "zh": ""
    },
    "npm": "dsh-ops",
-   "stars": 6547,
+   "stars": 6551,
    "install": "dsh plugin --profile web add dsh-ops",
    "added": "2026-10-10"
   },
@@ -14422,7 +14422,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 462,
+   "stars": 463,
    "install": "dsh plugin --profile web add github:xcisxc29/dsh-wechat",
    "added": "2026-10-08"
   },
@@ -14437,7 +14437,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 7097,
+   "stars": 7108,
    "install": "dsh plugin --profile web add github:QingYunA/answer-me-with-html",
    "added": "2026-10-12"
   },
@@ -14467,7 +14467,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1029,
+   "stars": 1033,
    "install": "dsh plugin --profile web add github:c3cvld7aag/fujiang-dsh",
    "added": "2026-10-03"
   },
@@ -14497,7 +14497,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 249,
+   "stars": 251,
    "install": "dsh plugin --profile web add github:jaccen/Awesome-Gaussian-Skills",
    "added": "2026-10-12"
   },
@@ -14511,9 +14511,9 @@
     "en": "Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents with persistent memory, identities and permissions, extensible through DSH plugins.｜基于 DeepSeek Harness 的开源 GrokBot 平替：有长期记忆的个人 AI Bot 团队，支持多 Bot 协作、身份权限与插件生态扩展。MIT.",
     "zh": ""
    },
-   "npm": null,
-   "stars": 1132,
-   "install": "dsh plugin --profile web add github:BotHarness/DeepSeekBot",
+   "npm": "deepseekbot",
+   "stars": 1133,
+   "install": "dsh plugin --profile web add deepseekbot",
    "added": "2026-10-13"
   },
   {
@@ -14617,7 +14617,7 @@
     "zh": ""
    },
    "npm": "dsh-xdpool",
-   "stars": 768,
+   "stars": 774,
    "install": "dsh plugin --profile web add dsh-xdpool",
    "added": "2026-10-16"
   },
@@ -14677,7 +14677,7 @@
     "zh": ""
    },
    "npm": "dsh-bili-scroll",
-   "stars": 1533,
+   "stars": 1536,
    "install": "dsh plugin --profile web add dsh-bili-scroll",
    "added": "2026-10-16"
   },
@@ -14707,7 +14707,7 @@
     "zh": ""
    },
    "npm": "dsh-mcp-connector",
-   "stars": 169,
+   "stars": 171,
    "install": "dsh plugin --profile web add dsh-mcp-connector",
    "added": "2026-10-17"
   },
@@ -14722,7 +14722,7 @@
     "zh": ""
    },
    "npm": "@eduwork/dsh-knowledge-studio",
-   "stars": 533,
+   "stars": 537,
    "install": "dsh plugin --profile web add @eduwork/dsh-knowledge-studio",
    "added": "2026-10-19"
   },
@@ -14767,7 +14767,7 @@
     "zh": ""
    },
    "npm": "dsh-computer-use-win",
-   "stars": 1292,
+   "stars": 1301,
    "install": "dsh plugin --profile web add dsh-computer-use-win",
    "added": "2026-10-19"
   },
@@ -14797,7 +14797,7 @@
     "zh": ""
    },
    "npm": "dsh-session-manager",
-   "stars": 208,
+   "stars": 214,
    "install": "dsh plugin --profile web add dsh-session-manager",
    "added": "2026-10-18"
   },
@@ -14812,7 +14812,7 @@
     "zh": ""
    },
    "npm": "dsh-pentester",
-   "stars": 194,
+   "stars": 198,
    "install": "dsh plugin --profile web add dsh-pentester",
    "added": "2026-10-14"
   },
@@ -14872,7 +14872,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2213,
+   "stars": 2215,
    "install": "dsh plugin --profile web add github:Ebony-Vinyl/EAC-design-world",
    "added": "2026-10-18"
   },
@@ -14887,7 +14887,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 5611,
+   "stars": 5614,
    "install": "dsh plugin --profile web add github:iflytek/skillhub",
    "added": "2026-10-21"
   },
@@ -14902,7 +14902,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 7467,
+   "stars": 7507,
    "install": "dsh plugin --profile web add github:mmparko/dsh-purge",
    "added": "2026-10-13"
   },
@@ -14917,7 +14917,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 266,
+   "stars": 267,
    "install": "dsh plugin --profile web add github:iJetLi/dsh-providers-hub",
    "added": "2026-10-21"
   },
@@ -14992,7 +14992,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2742,
+   "stars": 2806,
    "install": "dsh plugin --profile web add github:oceanbase/powercontext",
    "added": "2026-10-23"
   },
@@ -15037,7 +15037,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 194,
+   "stars": 196,
    "install": "dsh plugin --profile web add github:dphmoblie/deepseek-harness-android",
    "added": "2026-10-22"
   },
@@ -15082,7 +15082,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 162,
+   "stars": 163,
    "install": "dsh plugin --profile web add github:sol5766/dshm",
    "added": "2026-10-08"
   },
@@ -15232,7 +15232,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 146,
+   "stars": 148,
    "install": "dsh plugin --profile web add github:heshengtao/exameow",
    "added": "2026-10-25"
   },
@@ -15261,9 +15261,9 @@
     "en": "Your AI forgets every session. Give it a memory it can trust: local-first, review-gated agent memory — one SQLite vault for DSH, Claude Code, Codex, Cursor and any MCP client, with an immutable audit log and a token ledger. Open source, self-hosted, no cloud.",
     "zh": ""
    },
-   "npm": "@mengbot/mem",
-   "stars": 271,
-   "install": "dsh plugin --profile web add @mengbot/mem",
+   "npm": "memory-eternal",
+   "stars": 272,
+   "install": "dsh plugin --profile web add memory-eternal",
    "added": "2026-10-26"
   },
   {
@@ -15277,7 +15277,7 @@
     "zh": ""
    },
    "npm": "dsh-flash-presets",
-   "stars": 424,
+   "stars": 429,
    "install": "dsh plugin --profile web add dsh-flash-presets",
    "added": "2026-10-24"
   },
@@ -15307,7 +15307,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 21557,
+   "stars": 21818,
    "install": "dsh plugin --profile web add github:kingcharleslzy-ai/dsh-purge",
    "added": "2026-10-25"
   },
@@ -15322,7 +15322,7 @@
     "zh": ""
    },
    "npm": "dsh-prompt",
-   "stars": 202,
+   "stars": 203,
    "install": "dsh plugin --profile web add dsh-prompt",
    "added": "2026-10-27"
   },
@@ -15337,7 +15337,7 @@
     "zh": ""
    },
    "npm": "dsh-notify-me",
-   "stars": 212,
+   "stars": 213,
    "install": "dsh plugin --profile web add dsh-notify-me",
    "added": "2026-10-26"
   },
@@ -15352,7 +15352,7 @@
     "zh": ""
    },
    "npm": "dsh-video-skin",
-   "stars": 154,
+   "stars": 155,
    "install": "dsh plugin --profile web add dsh-video-skin",
    "added": "2026-10-26"
   },
@@ -15382,7 +15382,7 @@
     "zh": ""
    },
    "npm": "dsh-open-market",
-   "stars": 465,
+   "stars": 467,
    "install": "dsh plugin --profile web add dsh-open-market",
    "added": "2026-10-28"
   },
@@ -15397,7 +15397,7 @@
     "zh": ""
    },
    "npm": "dsh-baton-host",
-   "stars": 312,
+   "stars": 315,
    "install": "dsh plugin --profile web add dsh-baton-host",
    "added": "2026-10-28"
   },
@@ -15502,7 +15502,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 73996,
+   "stars": 76259,
    "install": "dsh plugin --profile web add github:ccch1mneyyy/dsh-Go",
    "added": "2026-10-30"
   },
@@ -15592,7 +15592,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 374,
+   "stars": 378,
    "install": "dsh plugin --profile web add github:huaguoxingkong/dsh-prompt-rewriter",
    "added": "2026-10-31"
   },
@@ -15607,7 +15607,7 @@
     "zh": ""
    },
    "npm": "dsh-guizang-design",
-   "stars": 1300,
+   "stars": 1303,
    "install": "dsh plugin --profile web add dsh-guizang-design",
    "added": "2026-10-31"
   },
@@ -15652,7 +15652,7 @@
     "zh": ""
    },
    "npm": "@next-ai-drawio/dsh",
-   "stars": 37691,
+   "stars": 37704,
    "install": "dsh plugin --profile web add @next-ai-drawio/dsh",
    "added": "2026-11-01"
   },
@@ -15682,7 +15682,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1780,
+   "stars": 1791,
    "install": "dsh plugin --profile web add github:yexi-by/dsh-unrestricted",
    "added": "2026-10-31"
   },
@@ -15757,7 +15757,7 @@
     "zh": ""
    },
    "npm": "dsh-see-now",
-   "stars": 893,
+   "stars": 896,
    "install": "dsh plugin --profile web add dsh-see-now",
    "added": "2026-11-02"
   },
@@ -15772,7 +15772,7 @@
     "zh": ""
    },
    "npm": "@mebular/dsh-plugin",
-   "stars": 559,
+   "stars": 568,
    "install": "dsh plugin --profile web add @mebular/dsh-plugin",
    "added": "2026-11-02"
   },
@@ -15787,7 +15787,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 41138,
+   "stars": 41221,
    "install": "dsh plugin --profile web add github:alchaincyf/nuwa-skill",
    "added": "2026-11-03"
   },
@@ -15802,7 +15802,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1447,
+   "stars": 1448,
    "install": "dsh plugin --profile web add github:yjl9903/AnimeGarden",
    "added": "2026-11-02"
   },
@@ -15817,7 +15817,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3353,
+   "stars": 3391,
    "install": "dsh plugin --profile web add github:poco-ai/Agentero",
    "added": "2026-11-03"
   },
@@ -15847,7 +15847,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 32781,
+   "stars": 32821,
    "install": "dsh plugin --profile web add github:alchaincyf/huashu-design",
    "added": "2026-11-04"
   },
@@ -15937,7 +15937,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1135,
+   "stars": 1149,
    "install": "dsh plugin --profile web add github:ZXEB/dsh-purge",
    "added": "2026-10-23"
   },
@@ -15997,7 +15997,7 @@
     "zh": ""
    },
    "npm": "dsh-media-desk",
-   "stars": 1994,
+   "stars": 2001,
    "install": "dsh plugin --profile web add dsh-media-desk",
    "added": "2026-11-05"
   },
@@ -16042,7 +16042,7 @@
     "zh": ""
    },
    "npm": "dsh-agent-compare",
-   "stars": 614,
+   "stars": 641,
    "install": "dsh plugin --profile web add dsh-agent-compare",
    "added": "2026-11-05"
   },
@@ -16087,7 +16087,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 31014,
+   "stars": 31086,
    "install": "dsh plugin --profile web add github:yikart/AiToEarn",
    "added": "2026-11-06"
   },
@@ -16147,7 +16147,7 @@
     "zh": ""
    },
    "npm": "@zseven-w/dsh-game-studio",
-   "stars": 1309,
+   "stars": 1321,
    "install": "dsh plugin --profile web add @zseven-w/dsh-game-studio",
    "added": "2026-11-06"
   },
@@ -16207,7 +16207,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 315,
+   "stars": 317,
    "install": "dsh plugin --profile web add github:realMisakaMikoto/dsh-purge",
    "added": "2026-11-03"
   },
@@ -16222,7 +16222,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 12704,
+   "stars": 12724,
    "install": "dsh plugin --profile web add github:dataelement/bisheng",
    "added": "2026-11-06"
   },
@@ -16237,7 +16237,7 @@
     "zh": ""
    },
    "npm": "dsh-live-compact",
-   "stars": 531,
+   "stars": 560,
    "install": "dsh plugin --profile web add dsh-live-compact",
    "added": "2026-11-07"
   },
@@ -16252,7 +16252,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 629,
+   "stars": 635,
    "install": "dsh plugin --profile web add github:xqpsec/dsh-jailbreak",
    "added": "2026-11-07"
   },
@@ -16312,7 +16312,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 311,
+   "stars": 312,
    "install": "dsh plugin --profile web add github:poco-ai/agentero-dsh-plugin",
    "added": "2026-11-05"
   },
@@ -16327,7 +16327,7 @@
     "zh": ""
    },
    "npm": "dsh-drawai",
-   "stars": 1224,
+   "stars": 1231,
    "install": "dsh plugin --profile web add dsh-drawai",
    "added": "2026-11-08"
   },
@@ -16342,7 +16342,7 @@
     "zh": ""
    },
    "npm": "dsh-windows-mcp",
-   "stars": 4155,
+   "stars": 4212,
    "install": "dsh plugin --profile web add dsh-windows-mcp",
    "added": "2026-11-08"
   },
@@ -16372,7 +16372,7 @@
     "zh": ""
    },
    "npm": "dsh-boot-suite",
-   "stars": 231,
+   "stars": 232,
    "install": "dsh plugin --profile web add dsh-boot-suite",
    "added": "2026-11-05"
   },
@@ -16387,7 +16387,7 @@
     "zh": ""
    },
    "npm": "dsh-mole",
-   "stars": 78960,
+   "stars": 79031,
    "install": "dsh plugin --profile web add dsh-mole",
    "added": "2026-11-09"
   },
@@ -16462,7 +16462,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 5023,
+   "stars": 5027,
    "install": "dsh plugin --profile web add github:openBitFun/OpenBitFun",
    "added": "2026-11-10"
   },
@@ -16522,7 +16522,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1811,
+   "stars": 1826,
    "install": "dsh plugin --profile web add github:CallMeGuLab/dsh-purge-safe",
    "added": "2026-11-07"
   },
@@ -16537,7 +16537,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 20799,
+   "stars": 20899,
    "install": "dsh plugin --profile web add github:nexu-io/openmotion",
    "added": "2026-11-11"
   },
@@ -16582,7 +16582,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 14809,
+   "stars": 14867,
    "install": "dsh plugin --profile web add github:kunkundi/crossdesk",
    "added": "2026-11-12"
   },
@@ -16687,7 +16687,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1200,
+   "stars": 1203,
    "install": "dsh plugin --profile web add github:kingcharleslzy-ai/DSH-Spicy",
    "added": "2026-11-13"
   },
@@ -16702,7 +16702,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 662,
+   "stars": 677,
    "install": "dsh plugin --profile web add github:Burns1028/moa-plus",
    "added": "2026-11-14"
   },
@@ -16732,7 +16732,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 157,
+   "stars": 159,
    "install": "dsh plugin --profile web add github:guzhou079-arch/deepseek-harness-android",
    "added": "2026-11-13"
   },
@@ -16762,7 +16762,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 298,
+   "stars": 299,
    "install": "dsh plugin --profile web add github:scarletkc/Hatoba",
    "added": "2026-11-15"
   },
@@ -16792,7 +16792,7 @@
     "zh": ""
    },
    "npm": "dsh-plugin-goecs",
-   "stars": 2608,
+   "stars": 2610,
    "install": "dsh plugin --profile web add dsh-plugin-goecs",
    "added": "2026-11-16"
   },
@@ -16807,7 +16807,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 554,
+   "stars": 557,
    "install": "dsh plugin --profile web add github:Bytedesk/bytedesk",
    "added": "2026-11-14"
   },
@@ -16867,7 +16867,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 548,
+   "stars": 550,
    "install": "dsh plugin --profile web add github:bruc3van/awesome-dsh-plugin-pro",
    "added": "2026-11-18"
   },
@@ -16897,7 +16897,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 390,
+   "stars": 391,
    "install": "dsh plugin --profile web add github:Li-Evan/BloomTutor",
    "added": "2026-11-17"
   },
@@ -16957,7 +16957,7 @@
     "zh": ""
    },
    "npm": "dsh-mobile-plugin",
-   "stars": 1100,
+   "stars": 1111,
    "install": "dsh plugin --profile web add dsh-mobile-plugin",
    "added": "2026-11-18"
   },
@@ -16987,7 +16987,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 688,
+   "stars": 691,
    "install": "dsh plugin --profile web add github:chenkezhen480/dsh-world",
    "added": "2026-11-18"
   },
@@ -17002,7 +17002,7 @@
     "zh": ""
    },
    "npm": "dsh-design-studio",
-   "stars": 382,
+   "stars": 389,
    "install": "dsh plugin --profile web add dsh-design-studio",
    "added": "2026-11-18"
   },
@@ -17032,7 +17032,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1037,
+   "stars": 1041,
    "install": "dsh plugin --profile web add github:ai-timon/timon",
    "added": "2026-11-19"
   },
@@ -17047,7 +17047,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 661,
+   "stars": 665,
    "install": "dsh plugin --profile web add github:omdsh-dev/dsh-ego-browser",
    "added": "2026-11-20"
   },
@@ -17092,7 +17092,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 85752,
+   "stars": 87469,
    "install": "dsh plugin --profile web add github:mvanhorn/last30days-skill",
    "added": "2026-11-23"
   },
@@ -17107,7 +17107,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 4278,
+   "stars": 4280,
    "install": "dsh plugin --profile web add github:lennney/stop-that-shit",
    "added": "2026-11-23"
   },
@@ -17122,7 +17122,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 3258,
+   "stars": 3291,
    "install": "dsh plugin --profile web add github:Minglink/dsh-jailbreak-workflow",
    "added": "2026-11-22"
   },
@@ -17137,7 +17137,7 @@
     "zh": ""
    },
    "npm": "dsh-craft-anything",
-   "stars": 604,
+   "stars": 606,
    "install": "dsh plugin --profile web add dsh-craft-anything",
    "added": "2026-11-23"
   },
@@ -17167,7 +17167,7 @@
     "zh": ""
    },
    "npm": "ds-bot",
-   "stars": 10989,
+   "stars": 11019,
    "install": "dsh plugin --profile web add ds-bot",
    "added": "2026-11-24"
   },
@@ -17182,7 +17182,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 212,
+   "stars": 214,
    "install": "dsh plugin --profile web add github:ximizhou/convenient_window_free",
    "added": "2026-11-24"
   },
@@ -17257,7 +17257,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 159,
+   "stars": 160,
    "install": "dsh plugin --profile web add github:icyaaaww/dsh-soul",
    "added": "2026-11-24"
   },
@@ -17317,7 +17317,7 @@
     "zh": ""
    },
    "npm": "dsh-grok-search",
-   "stars": 163,
+   "stars": 164,
    "install": "dsh plugin --profile web add dsh-grok-search",
    "added": "2026-11-25"
   },
@@ -17377,7 +17377,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 31087,
+   "stars": 31114,
    "install": "dsh plugin --profile web add github:rohitg00/agentmemory",
    "added": "2026-11-27"
   },
@@ -17407,7 +17407,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 147,
+   "stars": 150,
    "install": "dsh plugin --profile web add github:MJ-CJM/DSH-Bot",
    "added": "2026-11-28"
   },
@@ -17437,7 +17437,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 158,
+   "stars": 159,
    "install": "dsh plugin --profile web add github:zhuchongba-01/dsh-breach",
    "added": "2026-11-29"
   },
@@ -17467,7 +17467,7 @@
     "zh": ""
    },
    "npm": "google-trends-for-agent",
-   "stars": 861,
+   "stars": 907,
    "install": "dsh plugin --profile web add google-trends-for-agent",
    "added": "2026-12-01"
   },
@@ -17482,7 +17482,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 336,
+   "stars": 343,
    "install": "dsh plugin --profile web add github:keli-wen/cospan",
    "added": "2026-12-01"
   },
@@ -17512,7 +17512,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 267,
+   "stars": 269,
    "install": "dsh plugin --profile web add github:wm-1688/dsh-workbench",
    "added": "2026-12-02"
   },
@@ -17542,7 +17542,7 @@
     "zh": ""
    },
    "npm": "dsh-chief",
-   "stars": 220,
+   "stars": 221,
    "install": "dsh plugin --profile web add dsh-chief",
    "added": "2026-12-01"
   },
@@ -17557,7 +17557,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2081,
+   "stars": 2098,
    "install": "dsh plugin --profile web add github:openartifactsai/open-artifacts",
    "added": "2026-12-05"
   },
@@ -17572,7 +17572,7 @@
     "zh": ""
    },
    "npm": "dsh-dudu",
-   "stars": 227,
+   "stars": 228,
    "install": "dsh plugin --profile web add dsh-dudu",
    "added": "2026-12-05"
   },
@@ -17602,7 +17602,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 405,
+   "stars": 413,
    "install": "dsh plugin --profile web add github:superj0107/dsh-pojia",
    "added": "2026-12-04"
   },
@@ -17662,7 +17662,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 395,
+   "stars": 403,
    "install": "dsh plugin --profile web add github:QuestMeet/questmeet-skill",
    "added": "2026-11-30"
   },
@@ -17692,7 +17692,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 297,
+   "stars": 299,
    "install": "dsh plugin --profile web add github:Dataojitori/horon",
    "added": "2026-12-10"
   },
@@ -17707,7 +17707,7 @@
     "zh": ""
    },
    "npm": "dsh-claude-preset",
-   "stars": 234,
+   "stars": 245,
    "install": "dsh plugin --profile web add dsh-claude-preset",
    "added": "2026-12-07"
   },
@@ -17722,7 +17722,7 @@
     "zh": ""
    },
    "npm": "dsh-compaction-weave",
-   "stars": 170,
+   "stars": 172,
    "install": "dsh plugin --profile web add dsh-compaction-weave",
    "added": "2026-12-11"
   },
@@ -17752,7 +17752,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 880,
+   "stars": 883,
    "install": "dsh plugin --profile web add github:aureth-labs/dsh-aurabot",
    "added": "2026-12-12"
   },
@@ -17767,7 +17767,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 387,
+   "stars": 403,
    "install": "dsh plugin --profile web add github:sleepy-zone/sleepy-character-lab",
    "added": "2026-12-13"
   },
@@ -17827,7 +17827,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 2409,
+   "stars": 2506,
    "install": "dsh plugin --profile web add github:nexu-io/opentv",
    "added": "2026-12-17"
   },
@@ -17842,7 +17842,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 290,
+   "stars": 406,
    "install": "dsh plugin --profile web add github:abigaildigital01/fabfilter-pro-ds",
    "added": "2026-12-13"
   },
@@ -17872,7 +17872,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 376,
+   "stars": 377,
    "install": "dsh plugin --profile web add github:lili-luo/dsh-plugin-bundle",
    "added": "2026-12-19"
   },
@@ -17902,7 +17902,7 @@
     "zh": ""
    },
    "npm": "@model-go/dsh-modelgo-provider",
-   "stars": 883,
+   "stars": 1053,
    "install": "dsh plugin --profile web add @model-go/dsh-modelgo-provider",
    "added": "2026-12-18"
   },
@@ -17932,7 +17932,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 7970,
+   "stars": 8031,
    "install": "dsh plugin --profile web add github:ZSeven-W/op-studio",
    "added": "2026-12-20"
   },
@@ -17962,7 +17962,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 1172,
+   "stars": 1226,
    "install": "dsh plugin --profile web add github:ThinkFlowLab/OpenDirector",
    "added": "2026-12-22"
   },
@@ -18007,7 +18007,7 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 191,
+   "stars": 193,
    "install": "dsh plugin --profile web add github:8cheh/dsh-medit",
    "added": "2026-12-23"
   },
@@ -18022,7 +18022,7 @@
     "zh": ""
    },
    "npm": "dsh-cheso-design",
-   "stars": 180,
+   "stars": 183,
    "install": "dsh plugin --profile web add dsh-cheso-design",
    "added": "2026-12-21"
   },
@@ -18037,10 +18037,280 @@
     "zh": ""
    },
    "npm": null,
-   "stars": 231,
+   "stars": 251,
    "install": "dsh plugin --profile web add github:flufy3d/MemKernel",
    "added": "2026-12-23"
+  },
+  {
+   "name": "agent-plugin",
+   "owner": "ChatCut-Inc",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin",
+   "page": "",
+   "category": "vision",
+   "description": {
+    "en": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 1226,
+   "install": "dsh plugin --profile web add github:ChatCut-Inc/agent-plugin",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-console-ssl-4000-e",
+   "owner": "Muratmartins56",
+   "url": "https://github.com/Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e",
+   "page": "",
+   "category": "notifications",
+   "description": {
+    "en": "Plugin Alliance Brainworx bx Console SSL 4000 E; analog console channel strip emulation for Windows desktop; EQ bands, dynamics section, bus compression. Mix engineers.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 274,
+   "install": "dsh plugin --profile web add github:Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "agent-os",
+   "owner": "micha3l8",
+   "url": "https://github.com/micha3l8/agent-os",
+   "page": "",
+   "category": "workflow",
+   "description": {
+    "en": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 269,
+   "install": "dsh plugin --profile web add github:micha3l8/agent-os",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "2caudio-breeze-2",
+   "owner": "aishaa2345",
+   "url": "https://github.com/aishaa2345/2caudio-breeze-2",
+   "page": "",
+   "category": "fun",
+   "description": {
+    "en": "2CAudio Breeze 2 is a reverb plugin for music production on Windows. Includes dual-engine reverb algorithm, real-time modulation control and a preset library browser.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 267,
+   "install": "dsh plugin --profile web add github:aishaa2345/2caudio-breeze-2",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-ampeg-svt-vr",
+   "owner": "Mervesaputra",
+   "url": "https://github.com/Mervesaputra/plugin-alliance-ampeg-svt-vr",
+   "page": "",
+   "category": "other",
+   "description": {
+    "en": "Plugin Alliance Ampeg SVT-VR is a tube bass amplifier emulation that models the classic Ampeg SVT rig for recording and mixing.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 266,
+   "install": "dsh plugin --profile web add github:Mervesaputra/plugin-alliance-ampeg-svt-vr",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-console-amek-9099",
+   "owner": "mikhailfreitas05",
+   "url": "https://github.com/mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
+   "page": "",
+   "category": "notifications",
+   "description": {
+    "en": "For mixing engineers, Plugin Alliance Brainworx bx Console Amek 9099 emulates the Amek 9099 analog console channel strip for Windows.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 264,
+   "install": "dsh plugin --profile web add github:mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-maag-eq4",
+   "owner": "lori-luo137",
+   "url": "https://github.com/lori-luo137/plugin-alliance-maag-eq4",
+   "page": "",
+   "category": "dev",
+   "description": {
+    "en": "Plugin Alliance Maag EQ4 is a parametric equalizer plugin for Windows DAWs. Includes Air Band high-frequency boost, 5-band equalization and a transformer-coupled analog output stage.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 263,
+   "install": "dsh plugin --profile web add github:lori-luo137/plugin-alliance-maag-eq4",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "fabfilter-pro-ds",
+   "owner": "omkartei98",
+   "url": "https://github.com/omkartei98/fabfilter-pro-ds",
+   "page": "",
+   "category": "dev",
+   "description": {
+    "en": "For mixing and mastering engineers, FabFilter Pro DS is the de-esser plugin that tames harsh sibilance in vocals and dialogue without dulling the highs.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 262,
+   "install": "dsh plugin --profile web add github:omkartei98/fabfilter-pro-ds",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-oberhausen",
+   "owner": "halldivya",
+   "url": "https://github.com/halldivya/plugin-alliance-brainworx-bx-oberhausen",
+   "page": "",
+   "category": "ui",
+   "description": {
+    "en": "For mixing engineers, Plugin Alliance Brainworx bx Oberhausen is the Windows plugin that recreates a vintage German tube compressor and EQ for bus and master processing.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 261,
+   "install": "dsh plugin --profile web add github:halldivya/plugin-alliance-brainworx-bx-oberhausen",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-console-neve-vxs",
+   "owner": "putraev6283",
+   "url": "https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs",
+   "page": "",
+   "category": "notifications",
+   "description": {
+    "en": "Processes and sums audio through virtual console channel strips and analog-modeled EQ and dynamics in the Windows plugin Brainworx bx Console Neve VXS.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 261,
+   "install": "dsh plugin --profile web add github:putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-ampeg-svt-3-pro",
+   "owner": "codefastbuild2000",
+   "url": "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+   "page": "",
+   "category": "ui",
+   "description": {
+    "en": "For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3 Pro emulates the classic tube bass amp and its driven EQ in a Windows plugin.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 260,
+   "install": "dsh plugin --profile web add github:codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "agent-e",
+   "owner": "liromanov2002",
+   "url": "https://github.com/liromanov2002/agent-e",
+   "page": "",
+   "category": "workflow",
+   "description": {
+    "en": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 259,
+   "install": "dsh plugin --profile web add github:liromanov2002/agent-e",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-vertigo-vsc-2",
+   "owner": "albertot49",
+   "url": "https://github.com/albertot49/plugin-alliance-vertigo-vsc-2",
+   "page": "",
+   "category": "ui",
+   "description": {
+    "en": "Vertex Mastering Software's Vertigo Vsc 2 brings the German studio's compression and brickwall limiting chain to Windows mixing engineers, with dual band independent controls for precise master bus control.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 259,
+   "install": "dsh plugin --profile web add github:albertot49/plugin-alliance-vertigo-vsc-2",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-console-ssl-4000-g",
+   "owner": "Labs-pro",
+   "url": "https://github.com/Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g",
+   "page": "",
+   "category": "notifications",
+   "description": {
+    "en": "Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's channel strip for tracking and mixing sessions.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 258,
+   "install": "dsh plugin --profile web add github:Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-vertigo-vsm-3",
+   "owner": "bonganichavez19",
+   "url": "https://github.com/bonganichavez19/plugin-alliance-vertigo-vsm-3",
+   "page": "",
+   "category": "ui",
+   "description": {
+    "en": "Mixes and masters with vertical sound modeling, tape saturation and vintage character in the Windows plugin Vertigo VSM 3.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 256,
+   "install": "dsh plugin --profile web add github:bonganichavez19/plugin-alliance-vertigo-vsm-3",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-digital-v3",
+   "owner": "repogreybear1994",
+   "url": "https://github.com/repogreybear1994/plugin-alliance-brainworx-bx-digital-v3",
+   "page": "",
+   "category": "billing",
+   "description": {
+    "en": "For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits a stereo master into M/S bands for tonal and stereo balance.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 252,
+   "install": "dsh plugin --profile web add github:repogreybear1994/plugin-alliance-brainworx-bx-digital-v3",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "plugin-alliance-brainworx-bx-console-focusrite-sc",
+   "owner": "freeworkswolf",
+   "url": "https://github.com/freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc",
+   "page": "",
+   "category": "notifications",
+   "description": {
+    "en": "Mixes and routes audio through modeled Focusrite console channel strips in the Windows plugin Brainworx bx Console Focusrite SC.",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 252,
+   "install": "dsh plugin --profile web add github:freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc",
+   "added": "2026-12-24"
+  },
+  {
+   "name": "dsh-realvoice",
+   "owner": "fourzkw",
+   "url": "https://github.com/fourzkw/dsh-realvoice",
+   "page": "",
+   "category": "vision",
+   "description": {
+    "en": "RealVoice · 真声帮助 DeepSeek Harness（DSH）中的模型分析复杂音频，按声音定位视频片段，结合画面判断发生了什么。支持按时间戳回听、语音转文字、文字转语音和多角色配音。",
+    "zh": ""
+   },
+   "npm": null,
+   "stars": 145,
+   "install": "dsh plugin --profile web add github:fourzkw/dsh-realvoice",
+   "added": "2026-12-22"
   }
  ],
- "githubExtra": 1
+ "githubExtra": 18
 }
